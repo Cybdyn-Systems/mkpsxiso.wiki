@@ -315,10 +315,10 @@ Recommendation:
   <track type="data" xa_edc="true" new_type="false">
     <identifiers system="PLAYSTATION" application="PLAYSTATION" volume="MYGAME"/>
     <directory_tree>
-      <file name="SYSTEM.CNF" source="BETA/SYSTEM.CNF" order="0"/>
-      <file name="MAIN.EXE" source="BETA/MAIN.EXE" order="1"/>
+      <file name="SYSTEM.CNF" source="MYDIR/SYSTEM.CNF" order="0"/>
+      <file name="MAIN.EXE" source="MYDIR2/MAIN.EXE" order="1"/>
       <dir name="DATA">
-        <file source="BETA/FILE1.BIN"/>
+        <file source="MYDIR/FILE1.BIN"/>
       </dir>
     </directory_tree>
   </track>
