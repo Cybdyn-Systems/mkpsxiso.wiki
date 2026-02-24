@@ -1,4 +1,4 @@
-# MKPSXISO Overview
+# Overview
 
 This guide documents how to build PlayStation CD images with `mkpsxiso`, including:
 
